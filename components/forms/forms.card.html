@@ -1,0 +1,18 @@
+<!-- @dsCard group="Components" viewport="700x330" name="Form Inputs" subtitle="Funnel/application fields + A2P consent checkboxes" -->
+<!DOCTYPE html><html><head><link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+</head><body style="margin:0;background:#fff;padding:24px">
+<div id="root"></div>
+<script type="text/babel">
+const {Input,ConsentCheckbox}=window.PrivatePracticeCollectiveDesignSystem_9dc6d2;
+ReactDOM.createRoot(document.getElementById('root')).render(<div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:'16px',maxWidth:'640px'}}>
+<Input label="First name" placeholder="Your name"/>
+<Input label="Phone" optional placeholder="(555) 000-0000" hint="Only if you'd like a text back"/>
+<Input label="Your practice / role" as="select" options={['Solo private practice','Group practice','Other']}/>
+<Input label="Email" type="email" placeholder="you@practice.com"/>
+<div style={{gridColumn:'1 / -1'}}><ConsentCheckbox>I consent to receive non-marketing text messages from Private Practice Collective LLC about my appointment and service inquiries. Reply STOP to opt out.</ConsentCheckbox></div>
+</div>);
+</script></body></html>

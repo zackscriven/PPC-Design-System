@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 240" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">Private Practice Collective dark background logo</title>
+  <desc id="desc">The Private Practice Collective parent-company logo optimized for deep plum backgrounds.</desc>
+
+  <rect width="980" height="240" fill="#3A3044"></rect>
+
+  <g transform="translate(120 120)">
+    <rect x="-62" y="-62" width="124" height="124" rx="24" fill="#554861"></rect>
+    <rect x="-50" y="-50" width="100" height="100" rx="18" fill="none" stroke="#EFCB9D" stroke-width="2.5"></rect>
+    <text x="0" y="25" font-family="Playfair Display, Georgia, serif" font-size="78" font-weight="500" text-anchor="middle" fill="#FFF8F2">P</text>
+  </g>
+
+  <g transform="translate(220 120)">
+    <text x="0" y="-6" font-family="Playfair Display, Georgia, serif" font-size="50" font-weight="500" fill="#FFF8F2">Private Practice Collective</text>
+    <text x="3" y="32" font-family="Nunito, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#EFCB9D">Business systems for private practices</text>
+  </g>
+</svg>

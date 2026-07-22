@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">Private Practice CRM monochrome charcoal logo</title>
+  <desc id="desc">A single-color deep text version of the Private Practice CRM horizontal logo.</desc>
+
+  <g transform="translate(98 100)" fill="none" stroke="#241B29">
+    <rect x="-62" y="-62" width="124" height="124" rx="24" stroke-width="8"></rect>
+    <rect x="-48" y="-48" width="96" height="96" rx="17" stroke-width="2.5"></rect>
+    <text x="-18" y="24" font-family="Playfair Display, Georgia, serif" font-size="78" font-weight="500" fill="#241B29" stroke="none">P</text>
+  </g>
+
+  <g transform="translate(196 100)">
+    <text x="0" y="-6" font-family="Playfair Display, Georgia, serif" font-size="48" font-weight="500" fill="#241B29">Private Practice CRM</text>
+    <text x="3" y="31" font-family="Nunito, Inter, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="4" fill="#241B29">PRACTICEOS</text>
+  </g>
+</svg>

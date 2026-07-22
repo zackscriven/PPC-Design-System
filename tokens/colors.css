@@ -1,0 +1,44 @@
+/* Private Practice Collective — locked palette (Brand Guidelines v0.2, 2026-07-07). White-dominant; do not reintroduce cream. */
+:root{
+--plum:#554861;
+--deep-plum:#3A3044;
+--white:#FFFFFF;
+--soft-white:#FFFFFF; /* same hex as white by canon; separate panels with hairline borders or soft blush, not a new tint */
+--peach:#EFCB9D;
+--deep-text:#241B29;
+--mauve:#7C666B;
+--soft-blush:#F7E8E5;
+/* Pillar accents — content-pillar system only (kickers, highlight covers); gold-tan + lightened plum are NOT general UI colors */
+--pillar-case-studies:#554861;
+--pillar-news:#3A3044;
+--pillar-education:#7C666B;
+--pillar-offer:#B89968;
+--pillar-workshops:#8B7E96;
+/* Semantic aliases */
+--surface-page:var(--white);
+--surface-panel:var(--soft-white);
+--surface-dark:var(--deep-plum);
+--surface-anchor:var(--plum);
+--surface-tint:var(--soft-blush);
+--text-body:var(--deep-text);
+--text-secondary:var(--mauve);
+--text-on-dark:#FFFFFF;
+--text-on-dark-soft:rgba(255,255,255,.72);
+--accent:var(--peach);
+--border-hairline:rgba(85,72,97,.16);
+--border-accent:var(--peach);
+--link:var(--plum);
+--link-hover:var(--deep-plum);
+--focus-ring:rgba(85,72,97,.35);
+/* PracticeOS — next-generation brand layer (created 2026-07-16, proposed). Dark-first console identity; inherits plum + peach, adds Iris. These are PracticeOS-surface colors ONLY — never use on Collective/CRM marketing surfaces. */
+--os-ink:#1C1523; /* dominant dark surface — violet-black, next gen of deep text */
+--os-surface:#241B2E; /* raised panels on ink */
+--os-plum:var(--plum); /* family anchor, structural */
+--os-iris:#A78BC8; /* the next-gen signal — luminous plum; interactive accents, live states, key data */
+--os-iris-bright:#C7B5E3; /* hover/glow tier of iris on dark */
+--os-peach:var(--peach); /* inherited accent — thin rules, frame borders */
+--os-text:#F2EDF7; /* primary text on ink */
+--os-text-soft:rgba(242,237,247,.64); /* secondary text on ink */
+--os-hairline:rgba(167,139,200,.22); /* borders on dark */
+--font-mono:'Spline Sans Mono',ui-monospace,monospace; /* PracticeOS system language: labels, metrics, statuses */
+}

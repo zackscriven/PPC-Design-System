@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Company Site" description="Marketing site for privatepracticecollective.co — home, services, and proposal one-pager with the company lockup" -->
+<helmet><script src="./ds-base.js"></script></helmet>
+<div style="min-height:100vh;background:#FFFFFF">
+<sc-if value="{{ showHome }}" hint-placeholder-val="{{ true }}"><x-import component-from-global-scope="CoHome" from="./Home.jsx" hint-size="100%,760px"></x-import></sc-if>
+<sc-if value="{{ showServices }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="CoServices" from="./Services.jsx" hint-size="100%,760px"></x-import></sc-if>
+<sc-if value="{{ showProposal }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="CoProposal" from="./Proposal.jsx" hint-size="100%,760px"></x-import></sc-if>
+<div style="position:fixed;bottom:16px;right:16px;z-index:50;display:flex;gap:6px;background:#3A3044;border-radius:999px;padding:6px">
+<sc-if value="{{ showHome }}" hint-placeholder-val="{{ true }}"><button style="font-family:var(--font-body);font-weight:700;font-size:12px;border:none;border-radius:999px;padding:7px 14px;cursor:pointer;background:#EFCB9D;color:#3A3044">Home</button></sc-if>
+<sc-if value="{{ notHome }}" hint-placeholder-val="{{ false }}"><button onClick="{{ goHome }}" style="font-family:var(--font-body);font-weight:700;font-size:12px;border:none;border-radius:999px;padding:7px 14px;cursor:pointer;background:transparent;color:#fff">Home</button></sc-if>
+<sc-if value="{{ showServices }}" hint-placeholder-val="{{ false }}"><button style="font-family:var(--font-body);font-weight:700;font-size:12px;border:none;border-radius:999px;padding:7px 14px;cursor:pointer;background:#EFCB9D;color:#3A3044">Services</button></sc-if>
+<sc-if value="{{ notServices }}" hint-placeholder-val="{{ true }}"><button onClick="{{ goServices }}" style="font-family:var(--font-body);font-weight:700;font-size:12px;border:none;border-radius:999px;padding:7px 14px;cursor:pointer;background:transparent;color:#fff">Services</button></sc-if>
+<sc-if value="{{ showProposal }}" hint-placeholder-val="{{ false }}"><button style="font-family:var(--font-body);font-weight:700;font-size:12px;border:none;border-radius:999px;padding:7px 14px;cursor:pointer;background:#EFCB9D;color:#3A3044">Proposal</button></sc-if>
+<sc-if value="{{ notProposal }}" hint-placeholder-val="{{ true }}"><button onClick="{{ goProposal }}" style="font-family:var(--font-body);font-weight:700;font-size:12px;border:none;border-radius:999px;padding:7px 14px;cursor:pointer;background:transparent;color:#fff">Proposal</button></sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+state = { view: 'home' };
+renderVals() {
+const v=this.state.view;
+return {
+showHome:v==='home',showServices:v==='services',showProposal:v==='proposal',
+notHome:v!=='home',notServices:v!=='services',notProposal:v!=='proposal',
+goHome:()=>this.setState({view:'home'}),goServices:()=>this.setState({view:'services'}),goProposal:()=>this.setState({view:'proposal'})
+};
+}
+}
+</script>
+</body>
+</html>

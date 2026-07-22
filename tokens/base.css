@@ -1,0 +1,4 @@
+/* Minimal base defaults so consumers get brand type + link colors for free */
+body{font-family:var(--font-body);color:var(--text-body);background:var(--surface-page);margin:0}
+a{color:var(--link);text-decoration:underline;text-underline-offset:2px}
+a:hover{color:var(--link-hover)}

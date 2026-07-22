@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "name": "Private Practice Collective — approved copy bank",
+    "updated": "2026-07-16",
+    "usage": "Pull lines verbatim or adapt lightly within voice rules. Never invent stats, pricing, or client numbers. Sentence case everywhere; all-caps only for short tracked kickers.",
+    "voice": "calm, practical, human, confident, quietly premium — 'you/your' to the reader, 'we' for the company; never first-person 'I/me' from Zack",
+    "sources": [
+      "PPC/Sales_and_Messaging/2026-06-29_private-practice-crm-ad-copy-bank.md",
+      "PPC/Sales_and_Messaging/2026-06-29_private-practice-crm-carousel-post-copy.md",
+      "PPC/Sales_and_Messaging/2026-06-22_privatepracticecollective-website-copy.md",
+      "PPC/Brand/Exports/2026-07-07_private-practice-crm-hiring-funnel-carousel.html"
+    ]
+  },
+  "one_liners": [
+    "Private Practice CRM is a warm, therapist-aware CRM and workflow system for running the front office of a private practice.",
+    "A calmer way to run the front office of your practice.",
+    "Practice workflows, client follow-up, and CRM tools in one place.",
+    "Built for private-practice therapists who need systems that feel human.",
+    "The operating layer behind a more organized practice.",
+    "The front-office layer most EHRs don't solve.",
+    "Less scattered admin. More consistent client care."
+  ],
+  "headlines": [
+    "From scattered to a full calendar",
+    "The front office behind a full week",
+    "A calmer way to fill your practice",
+    "The layer most EHRs don't solve",
+    "Not a marketing problem",
+    "The system behind a full week",
+    "Built for solo private practice",
+    "Your front office, one calm system",
+    "One system, not five tools",
+    "Everything before & between sessions",
+    "No VA. No agency. One system.",
+    "5 founding practice spots"
+  ],
+  "hooks": [
+    "Most therapists don't have a marketing problem — they have a front-office problem.",
+    "A quiet front office is usually a leaking one.",
+    "Great in session. Buried in admin? This is for you.",
+    "Your EHR runs your clinical work. What runs your front office?",
+    "No VA. No agency. No going viral. One system.",
+    "You didn't open a practice to chase leads and wrangle software.",
+    "Most private practices don't lose clients in the therapy room. They lose them in the front office.",
+    "Right now your front office is probably five tools and a notes app.",
+    "The front office of a private practice shouldn't run on memory, sticky notes, missed calls, and manual follow-up."
+  ],
+  "ctas": [
+    "Tap Apply Now to claim one of the 5 founding practice spots.",
+    "Tap Apply Now if you want the next 30 days to feel more organized.",
+    "5 spots. Local practices only. Tap Apply Now.",
+    "Comment CRM and we will send the founding practice application.",
+    "DM us CRM if you want one of the 5 founding practice spots.",
+    "Save my seat",
+    "Register free",
+    "Book a free practice call",
+    "Start with Private Practice CRM",
+    "Let's Talk"
+  ],
+  "objection_reframes": [
+    { "objection": "I'm just a solo therapist.", "reframe": "Exactly. You don't need a hiring system today. You need a practice that grows well enough to require one." },
+    { "objection": "I need more marketing.", "reframe": "Most therapists don't have a marketing problem — they have a front-office problem." },
+    { "objection": "I'll just hire a VA.", "reframe": "You don't need to become a marketer or hire a VA. You need one calm front-office system that quietly handles inquiries, bookings, follow-up, and intake while you do the clinical work." },
+    { "objection": "Isn't this just another tool?", "reframe": "Most private-practice owners don't need another disconnected tool. They need one calm front-office system." },
+    { "objection": "My EHR already does this.", "reframe": "Your EHR runs your clinical work. Private Practice CRM is the front-office layer most EHRs don't solve." }
+  ],
+  "closing_reassurance": [
+    "One local launch result, shared as proof — not a guarantee.",
+    "Not a guarantee. Not hype. Just one local practice with the system to hold the demand.",
+    "Billing run-rate, not collected revenue. One practice with the system to hold demand.",
+    "The point isn't a promise — it's structure."
+  ],
+  "approved_stats": {
+    "note": "Use verbatim only — confirmed by Zack against Helen's invoicing/session pace. Always framed as one practice's launch result, never a guarantee. 'Billing run-rate' only — never income, revenue, profit, collected, or take-home.",
+    "anonymization": "No Helen name/likeness publicly until she approves the exact creative. Pre-approval swaps: 'a Salt Lake City therapist' / 'one local practice' / 'a local solo practice'.",
+    "items": [
+      "Roughly 24 new clients by day 30",
+      "7 new clients in the first 14 days",
+      "20+ sessions/week by day 30",
+      "$100+/session billing rate",
+      "Six-figure annualized billing run-rate in month one",
+      "339 candidates scored · 232 applications · 16 interviews · 1 hire (hiring funnel)",
+      "Total ad spend $43.66 · cost per applicant $0.19 (hiring funnel)"
+    ]
+  },
+  "required_swaps": [
+    { "avoid": "income / revenue / profit / collected / take-home", "use": "billing run-rate" },
+    { "avoid": "guaranteeing a full calendar", "use": "fill more of their calendar" },
+    { "avoid": "guaranteeing increased income", "use": "support more consistent practice growth" },
+    { "avoid": "calling the product an EHR", "use": "the front-office layer most EHRs don't solve" },
+    { "avoid": "Helen De-Lovely (pre-approval)", "use": "a Salt Lake City therapist / one local practice" }
+  ],
+  "banned_phrases": [
+    "Revolutionary",
+    "Disruptive",
+    "Hack your practice",
+    "Guaranteed growth",
+    "HIPAA-compliant (unqualified)",
+    "Clinical outcome claims of any kind",
+    "Anything implying PPC provides therapy, diagnosis, or medical care",
+    "Invented stats or fake client numbers",
+    "Real pricing in design-system assets (use $XX/mo placeholders)",
+    "Emoji",
+    "Exclamation marks in headlines"
+  ],
+  "vocabulary": ["front office", "inquiries", "consults", "follow-up", "scheduling", "workflows", "admin", "calm", "calmer", "organized", "human", "warm", "structured"]
+}

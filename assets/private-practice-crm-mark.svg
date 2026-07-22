@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">Private Practice CRM mark</title>
+  <desc id="desc">A standalone framed P mark in plum, cream, and warm peach.</desc>
+
+  <rect x="18" y="18" width="124" height="124" rx="24" fill="#554861"></rect>
+  <rect x="30" y="30" width="100" height="100" rx="18" fill="none" stroke="#EFCB9D" stroke-width="2.5"></rect>
+  <text x="62" y="104" font-family="Playfair Display, Georgia, serif" font-size="78" font-weight="500" fill="#FFF8F2">P</text>
+</svg>

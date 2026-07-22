@@ -1,0 +1,42 @@
+<!-- @dsCard group="Brand" viewport="1240x1560" name="Copy Bank" subtitle="Approved headlines, hooks, CTAs, objection-reframes, stats & bans — machine-readable at copy/copy-bank.json" -->
+<!DOCTYPE html><html><head><link rel="stylesheet" href="../styles.css"><style>
+body{margin:0;background:#FFFFFF;font-family:var(--font-body);color:#241B29;padding:56px}
+h1{font-family:var(--font-display);font-weight:500;font-size:38px;margin:0}
+.sub{color:#7C666B;font-size:14px;margin:10px 0 0;max-width:760px;line-height:1.5}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px}
+.sec{border:1px solid rgba(85,72,97,.18);border-radius:10px;padding:24px 26px}
+.sec.full{grid-column:1/-1}
+.k{font-weight:800;font-size:12px;letter-spacing:.14em;color:#554861;margin:0 0 14px}
+.sec ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.sec li{font-size:14.5px;line-height:1.45;padding-left:20px;position:relative}
+.sec li::before{content:"";position:absolute;left:0;top:8px;width:7px;height:7px;border-radius:50%;background:#EFCB9D}
+.obj{display:grid;gap:14px}
+.obj div{font-size:14.5px;line-height:1.45}
+.obj b{font-family:var(--font-display);font-weight:500;font-style:italic;color:#554861;display:block;margin-bottom:2px}
+.ban li::before{background:#7C666B}
+.note{background:#F7E8E5;border-radius:8px;padding:14px 16px;font-size:13px;line-height:1.5;color:#3A3044;margin:0 0 16px}
+.swap{font-size:14px;line-height:1.5}
+.swap s{color:#7C666B}
+.swap em{font-style:normal;font-weight:700;color:#554861}
+</style></head>
+<body>
+<h1>Copy bank</h1>
+<p class="sub">Approved, mined from the live sales corpus (2026-06/07). Templates and agents pull from <code>copy/copy-bank.json</code>. Sentence case; no emoji; no exclamation marks in headlines; never invent stats.</p>
+<div class="grid" id="grid"></div>
+<script>
+fetch('./copy-bank.json').then(function(r){return r.json()}).then(function(d){
+function sec(title,items,cls,full){return '<div class="sec'+(full?' full':'')+'"><p class="k">'+title+'</p><ul class="'+(cls||'')+'">'+items.map(function(i){return '<li>'+i+'</li>'}).join('')+'</ul></div>'}
+var g=document.getElementById('grid');
+g.innerHTML=
+sec('ONE-LINERS',d.one_liners)+
+sec('HOOKS / OPENERS',d.hooks)+
+sec('HEADLINES (≤40 CHAR)',d.headlines)+
+sec('CTA LINES',d.ctas)+
+'<div class="sec full"><p class="k">OBJECTION REFRAMES</p><div class="obj">'+d.objection_reframes.map(function(o){return '<div><b>“'+o.objection+'”</b>'+o.reframe+'</div>'}).join('')+'</div></div>'+
+'<div class="sec"><p class="k">APPROVED STATS — USE VERBATIM</p><p class="note">'+d.approved_stats.note+'<br><br>'+d.approved_stats.anonymization+'</p><ul>'+d.approved_stats.items.map(function(i){return '<li>'+i+'</li>'}).join('')+'</ul></div>'+
+'<div class="sec"><p class="k">REQUIRED SWAPS</p><ul>'+d.required_swaps.map(function(s){return '<li class="swap"><s>'+s.avoid+'</s> → <em>'+s.use+'</em></li>'}).join('')+'</ul><p class="k" style="margin-top:22px">CLOSING REASSURANCE</p><ul>'+d.closing_reassurance.map(function(i){return '<li>'+i+'</li>'}).join('')+'</ul></div>'+
+sec('BANNED — LEGAL / COMPLIANCE, NOT STYLE',d.banned_phrases,'ban',true)+
+sec('PRACTICAL VOCABULARY',[d.vocabulary.join(' · ')],'',true);
+});
+</script>
+</body></html>

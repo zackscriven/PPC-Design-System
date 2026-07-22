@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Design System Reference" description="The complete brand system on one standalone page — color, type, naming, voice, logos, live components, templates" -->
+<helmet><script src="./ds-base.js"></script><style>html,body{margin:0;background:#FFFFFF}a{color:#554861}a:hover{color:#3A3044}</style></helmet>
+<div style="max-width:1160px;margin:0 auto;padding:64px 56px 96px;font-family:var(--font-body);color:#241B29;box-sizing:border-box">
+<header style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #EFCB9D;padding-bottom:28px">
+<div><x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.Logo" brand="collective" tone="light" kind="full" height="{{ logoH }}" hint-size="420px,64px"></x-import>
+<h1 style="margin:28px 0 0;font-family:var(--font-display);font-size:44px;font-weight:500;line-height:1.1">Design System Reference</h1>
+<p style="margin:10px 0 0;font-size:16px;color:#7C666B;max-width:640px">The complete brand system — color, type, naming, voice, logos, live components, and templates — in one standalone page.</p></div>
+<div style="font-size:12px;color:#7C666B;text-align:right;line-height:1.7">Guidelines v0.2<br>White-dominant standard<br>Exported 2026-07-16</div>
+</header>
+<section style="margin-top:56px">
+<h2 style="margin:0 0 6px;font-weight:800;font-size:13px;letter-spacing:.14em;color:#554861">NAMING — THREE LAYERS</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:16px">
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:20px 22px"><div style="font-family:var(--font-display);font-size:22px;font-weight:500">Private Practice Collective</div><p style="margin:8px 0 0;font-size:13px;color:#7C666B;line-height:1.6">The company. Pages, proposals, decks. Domain: privatepracticecollective.co</p></div>
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:20px 22px"><div style="font-family:var(--font-display);font-size:22px;font-weight:500;color:#554861">Private Practice CRM</div><p style="margin:8px 0 0;font-size:13px;color:#7C666B;line-height:1.6">The product. App, login, funnels. Domain: privatepracticecrm.app. Never crossed with company surfaces.</p></div>
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:20px 22px"><div style="font-weight:800;letter-spacing:.14em;font-size:15px;color:#7C666B;padding-top:6px">PRACTICEOS</div><p style="margin:10px 0 0;font-size:13px;color:#7C666B;line-height:1.6">The method layer — describe, never promote. PPC = internal only; "LLC" = fine print only.</p></div>
+</div>
+</section>
+<section style="margin-top:56px">
+<h2 style="margin:0;font-weight:800;font-size:13px;letter-spacing:.14em;color:#554861">COLOR — 60% WHITE · 25% PLUMS · 10% TEXT · 5% PEACH</h2>
+<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:16px">
+<div><div style="height:72px;border-radius:10px;background:#554861"></div><div style="font-size:12px;font-weight:800;margin-top:6px">Plum</div><div style="font-size:11px;color:#7C666B">#554861 · structure, anchors</div></div>
+<div><div style="height:72px;border-radius:10px;background:#3A3044"></div><div style="font-size:12px;font-weight:800;margin-top:6px">Deep Plum</div><div style="font-size:11px;color:#7C666B">#3A3044 · nav, dark surfaces</div></div>
+<div><div style="height:72px;border-radius:10px;background:#FFFFFF;border:1px solid rgba(85,72,97,.16);box-sizing:border-box"></div><div style="font-size:12px;font-weight:800;margin-top:6px">White</div><div style="font-size:11px;color:#7C666B">#FFFFFF · dominant surface</div></div>
+<div><div style="height:72px;border-radius:10px;background:#EFCB9D"></div><div style="font-size:12px;font-weight:800;margin-top:6px">Peach</div><div style="font-size:11px;color:#7C666B">#EFCB9D · accents, rules</div></div>
+<div><div style="height:72px;border-radius:10px;background:#241B29"></div><div style="font-size:12px;font-weight:800;margin-top:6px">Deep Text</div><div style="font-size:11px;color:#7C666B">#241B29 · body text</div></div>
+<div><div style="height:72px;border-radius:10px;background:#7C666B"></div><div style="font-size:12px;font-weight:800;margin-top:6px">Mauve</div><div style="font-size:11px;color:#7C666B">#7C666B · secondary text</div></div>
+<div><div style="height:72px;border-radius:10px;background:#F7E8E5"></div><div style="font-size:12px;font-weight:800;margin-top:6px">Soft Blush</div><div style="font-size:11px;color:#7C666B">#F7E8E5 · subtle fills only</div></div>
+</div>
+<p style="margin:14px 0 0;font-size:12px;color:#7C666B">Never introduce a color outside this table. One strong plum anchor per asset. No cream — white replaced it 2026-07-07. Pillar accents below are for content kickers and covers only.</p>
+</section>
+<section style="margin-top:56px">
+<h2 style="margin:0;font-weight:800;font-size:13px;letter-spacing:.14em;color:#554861">TYPOGRAPHY</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:16px">
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:24px 28px"><div style="font-family:var(--font-display);font-size:40px;font-weight:500;line-height:1.15">Playfair Display</div><p style="margin:10px 0 0;font-size:14px;color:#7C666B;line-height:1.6">Headlines, pull-quotes, wordmark, big figures. Weights 400–600; italic for quotes.</p><div style="margin-top:14px;font-family:var(--font-display);font-size:20px;font-style:italic;color:#554861">"A calmer way to run your practice."</div></div>
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:24px 28px"><div style="font-size:34px;font-weight:800;line-height:1.2">Nunito</div><p style="margin:10px 0 0;font-size:14px;color:#7C666B;line-height:1.6">Body, UI labels, buttons, forms, captions. Sentence case; no all-caps for long text; tracking only on short labels like <span style="font-weight:800;letter-spacing:.14em;font-size:11px">PRACTICEOS</span>.</p><div style="margin-top:14px;font-size:15px;line-height:1.6">Less scattered admin. More consistent client care.</div></div>
+</div>
+<p style="margin:14px 0 0;font-size:12px;color:#7C666B">Spline Sans Mono — PracticeOS system-language face (next-gen brand layer) only.</p>
+</section>
+<section style="margin-top:56px">
+<h2 style="margin:0;font-weight:800;font-size:13px;letter-spacing:.14em;color:#554861">CONTENT PILLARS — LIVE ACCENT SYSTEM</h2>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px">
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.Badge" pillar="case-studies" tone="solid" hint-size="180px,32px"></x-import>
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.Badge" pillar="news" tone="solid" hint-size="200px,32px"></x-import>
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.Badge" pillar="education" tone="solid" hint-size="170px,32px"></x-import>
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.Badge" pillar="offer" tone="solid" hint-size="160px,32px"></x-import>
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.Badge" pillar="workshops" tone="solid" hint-size="190px,32px"></x-import>
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.Badge" tone="outline" hint-size="140px,32px">CUSTOM LABEL</x-import>
+</div>
+<p style="margin:14px 0 0;font-size:12px;color:#7C666B">Pillar accents color kickers and covers only — never body text or large surfaces.</p>
+</section>
+<section style="margin-top:56px">
+<h2 style="margin:0;font-weight:800;font-size:13px;letter-spacing:.14em;color:#554861">LOGOS — TWO LOCKUPS, ONE MARK</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:16px">
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:28px;display:flex;align-items:center;justify-content:center;min-height:110px"><img src="../../assets/private-practice-collective-logo-light-bg.svg" style="height:56px" alt="Private Practice Collective lockup"></div>
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:28px;display:flex;align-items:center;justify-content:center;min-height:110px"><img src="../../assets/private-practice-crm-logo-light-bg.svg" style="height:56px" alt="Private Practice CRM lockup"></div>
+<div style="background:#3A3044;border-radius:12px;padding:28px;display:flex;align-items:center;justify-content:center;min-height:110px"><img src="../../assets/private-practice-collective-logo-dark-bg.svg" style="height:56px" alt="Dark-surface lockup"></div>
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:28px;display:flex;align-items:center;justify-content:center;min-height:110px"><img src="../../assets/private-practice-collective-mark.svg" style="height:72px" alt="Mark only"></div>
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:28px;display:flex;align-items:center;justify-content:center;min-height:110px"><img src="../../assets/private-practice-collective-logo-stacked.svg" style="height:88px" alt="Stacked lockup"></div>
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:28px;display:flex;align-items:center;justify-content:center;min-height:110px"><img src="../../assets/practiceos-logo-primary-horizontal.svg" style="height:44px" alt="PracticeOS lockup"></div>
+</div>
+<p style="margin:14px 0 0;font-size:12px;color:#7C666B;line-height:1.7">Company lockup on company surfaces; product lockup on product surfaces — never crossed. Mark-only for square/icon placements. Generous clear space; white or very light backgrounds; never stretch, recolor, add shadows, or place on photography. The framed P = a private, contained workspace.</p>
+</section>
+<section style="margin-top:56px">
+<h2 style="margin:0;font-weight:800;font-size:13px;letter-spacing:.14em;color:#554861">COMPONENTS — LIVE</h2>
+<div style="margin-top:20px;border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:24px 28px"><div style="font-size:11px;font-weight:800;letter-spacing:.12em;color:#7C666B;margin-bottom:14px">BUTTONS</div>
+<div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.Button" variant="primary" hint-size="150px,48px">Book a free call</x-import>
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.Button" variant="secondary" hint-size="130px,48px">See how it works</x-import>
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.Button" variant="ghost" hint-size="110px,48px">Learn more</x-import>
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.Button" variant="primary" size="sm" hint-size="90px,36px">Small</x-import>
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.Button" variant="primary" size="lg" hint-size="130px,56px">Large</x-import>
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.Button" variant="primary" disabled="{{ isTrue }}" hint-size="110px,48px">Disabled</x-import>
+</div></div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:16px">
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.StatCard" value="XX%" label="fewer missed follow-ups" note="illustrative" placeholder="{{ isTrue }}" hint-size="100%,180px"></x-import>
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.StatCard" value="X hrs" label="admin saved per week" note="illustrative" placeholder="{{ isTrue }}" hint-size="100%,180px"></x-import>
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.FeatureCard" title="One calm inbox" kicker="FRONT OFFICE" accent="{{ isTrue }}" hint-size="100%,180px">Every inquiry, reminder, and follow-up in one place — nothing slips.</x-import>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px">
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.QuoteBlock" quote="The best part wasn't the numbers — it was having a process that made the decision obvious." name="One local practice owner" tone="light" hint-size="100%,220px"></x-import>
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.QuoteBlock" quote="It finally feels like the front office runs itself." name="Client Name" role="Practice Name" tone="dark" hint-size="100%,220px"></x-import>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;align-items:start">
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.PricingCard" name="Founding Member" price="$XX" blurb="Placeholder offer layout — never real pricing." features="{{ pricingFeatures }}" featured="{{ isTrue }}" founding="{{ isTrue }}" hint-size="100%,420px"></x-import>
+<div style="display:grid;gap:14px">
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.Input" label="Practice name" placeholder="e.g. Cedar Counseling" hint-size="100%,80px"></x-import>
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.Input" label="What's feeling scattered right now?" as="textarea" optional="{{ isTrue }}" hint-size="100%,120px"></x-import>
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.ConsentCheckbox" hint-size="100%,60px"></x-import>
+<div><x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.FoundingRibbon" hint-size="160px,32px"></x-import></div>
+</div>
+</div>
+<div style="margin-top:16px;border:1px solid rgba(85,72,97,.16);border-radius:12px;overflow:hidden">
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.NavHeader" brand="collective" links="{{ navLinks }}" hint-size="100%,80px"></x-import>
+<x-import component-from-global-scope="PrivatePracticeCollectiveDesignSystem_9dc6d2.Footer" brand="collective" hint-size="100%,200px"></x-import>
+</div>
+</section>
+<section style="margin-top:56px">
+<h2 style="margin:0;font-weight:800;font-size:13px;letter-spacing:.14em;color:#554861">VOICE</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:16px">
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:22px 26px"><div style="font-weight:800;font-size:12px;letter-spacing:.12em;color:#554861;margin-bottom:12px">SAY</div><div style="font-size:14px;line-height:1.9">"A calmer way to run the front office of your practice."<br>"Built for private-practice therapists who need systems that feel human."<br>"Less scattered admin. More consistent client care."</div></div>
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:22px 26px"><div style="font-weight:800;font-size:12px;letter-spacing:.12em;color:#7C666B;margin-bottom:12px">NEVER</div><div style="font-size:14px;line-height:1.9;color:#7C666B"><s>Revolutionary</s> · <s>Disruptive</s> · <s>Hack your practice</s> · <s>Guaranteed growth</s><br>No unqualified "HIPAA-compliant" · no clinical outcome claims<br>No real pricing (placeholders only) · no invented client numbers</div></div>
+</div>
+</section>
+<section style="margin-top:56px">
+<h2 style="margin:0;font-weight:800;font-size:13px;letter-spacing:.14em;color:#554861">TEMPLATES</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px">
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:18px 22px"><div style="font-family:var(--font-display);font-size:19px;font-weight:500">Company Site</div><p style="margin:6px 0 0;font-size:13px;color:#7C666B">Private Practice Collective marketing page</p></div>
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:18px 22px"><div style="font-family:var(--font-display);font-size:19px;font-weight:500">Product Site</div><p style="margin:6px 0 0;font-size:13px;color:#7C666B">Private Practice CRM funnel page</p></div>
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:18px 22px"><div style="font-family:var(--font-display);font-size:19px;font-weight:500">Receipts Proof Post</div><p style="margin:6px 0 0;font-size:13px;color:#7C666B">Proof post or 3-slide carousel — placeholder figures only</p></div>
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:18px 22px"><div style="font-family:var(--font-display);font-size:19px;font-weight:500">Social Post &amp; Carousel</div><p style="margin:6px 0 0;font-size:13px;color:#7C666B">Pillar-accented feed formats</p></div>
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:18px 22px"><div style="font-family:var(--font-display);font-size:19px;font-weight:500">Story &amp; Highlight Covers</div><p style="margin:6px 0 0;font-size:13px;color:#7C666B">9:16 story cover + circular highlight cover, pillar-driven</p></div>
+<div style="border:1px solid rgba(85,72,97,.16);border-radius:12px;padding:18px 22px"><div style="font-family:var(--font-display);font-size:19px;font-weight:500">System Overview</div><p style="margin:6px 0 0;font-size:13px;color:#7C666B">One-page brand reference sheet</p></div>
+</div>
+</section>
+<footer style="margin-top:64px;border-top:1px solid rgba(85,72,97,.16);padding-top:20px;display:flex;justify-content:space-between;font-size:12px;color:#7C666B">
+<span>Private Practice Collective — Design System</span><span>Standalone reference export · works offline</span>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+renderVals() {
+return {
+isTrue: true,
+logoH: 56,
+navLinks: ['How it works','Proof','About'],
+pricingFeatures: ['Front-office CRM','Follow-up automations','Intake forms','Reporting']
+};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Product Site" description="Marketing/auth shell for privatepracticecrm.app — product home, founding funnel, pricing, and login with the product lockup" -->
+<helmet><script src="./ds-base.js"></script></helmet>
+<div style="min-height:100vh;background:#FFFFFF">
+<sc-if value="{{ showHome }}" hint-placeholder-val="{{ true }}"><x-import component-from-global-scope="CrmHome" from="./ProductHome.jsx" hint-size="100%,760px"></x-import></sc-if>
+<sc-if value="{{ showFunnel }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="CrmFunnel" from="./Funnel.jsx" hint-size="100%,760px"></x-import></sc-if>
+<sc-if value="{{ showPricing }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="CrmPricing" from="./Pricing.jsx" hint-size="100%,760px"></x-import></sc-if>
+<sc-if value="{{ showLogin }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="CrmLogin" from="./Login.jsx" hint-size="100%,760px"></x-import></sc-if>
+<div style="position:fixed;bottom:16px;right:16px;z-index:50;display:flex;gap:6px;background:#3A3044;border-radius:999px;padding:6px">
+<sc-if value="{{ showHome }}" hint-placeholder-val="{{ true }}"><button style="font-family:var(--font-body);font-weight:700;font-size:12px;border:none;border-radius:999px;padding:7px 14px;cursor:pointer;background:#EFCB9D;color:#3A3044">Home</button></sc-if>
+<sc-if value="{{ notHome }}" hint-placeholder-val="{{ false }}"><button onClick="{{ goHome }}" style="font-family:var(--font-body);font-weight:700;font-size:12px;border:none;border-radius:999px;padding:7px 14px;cursor:pointer;background:transparent;color:#fff">Home</button></sc-if>
+<sc-if value="{{ showFunnel }}" hint-placeholder-val="{{ false }}"><button style="font-family:var(--font-body);font-weight:700;font-size:12px;border:none;border-radius:999px;padding:7px 14px;cursor:pointer;background:#EFCB9D;color:#3A3044">Funnel</button></sc-if>
+<sc-if value="{{ notFunnel }}" hint-placeholder-val="{{ true }}"><button onClick="{{ goFunnel }}" style="font-family:var(--font-body);font-weight:700;font-size:12px;border:none;border-radius:999px;padding:7px 14px;cursor:pointer;background:transparent;color:#fff">Funnel</button></sc-if>
+<sc-if value="{{ showPricing }}" hint-placeholder-val="{{ false }}"><button style="font-family:var(--font-body);font-weight:700;font-size:12px;border:none;border-radius:999px;padding:7px 14px;cursor:pointer;background:#EFCB9D;color:#3A3044">Pricing</button></sc-if>
+<sc-if value="{{ notPricing }}" hint-placeholder-val="{{ true }}"><button onClick="{{ goPricing }}" style="font-family:var(--font-body);font-weight:700;font-size:12px;border:none;border-radius:999px;padding:7px 14px;cursor:pointer;background:transparent;color:#fff">Pricing</button></sc-if>
+<sc-if value="{{ showLogin }}" hint-placeholder-val="{{ false }}"><button style="font-family:var(--font-body);font-weight:700;font-size:12px;border:none;border-radius:999px;padding:7px 14px;cursor:pointer;background:#EFCB9D;color:#3A3044">Login</button></sc-if>
+<sc-if value="{{ notLogin }}" hint-placeholder-val="{{ true }}"><button onClick="{{ goLogin }}" style="font-family:var(--font-body);font-weight:700;font-size:12px;border:none;border-radius:999px;padding:7px 14px;cursor:pointer;background:transparent;color:#fff">Login</button></sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+state = { view: 'home' };
+renderVals() {
+const v=this.state.view;
+return {
+showHome:v==='home',showFunnel:v==='funnel',showPricing:v==='pricing',showLogin:v==='login',
+notHome:v!=='home',notFunnel:v!=='funnel',notPricing:v!=='pricing',notLogin:v!=='login',
+goHome:()=>this.setState({view:'home'}),goFunnel:()=>this.setState({view:'funnel'}),goPricing:()=>this.setState({view:'pricing'}),goLogin:()=>this.setState({view:'login'})
+};
+}
+}
+</script>
+</body>
+</html>

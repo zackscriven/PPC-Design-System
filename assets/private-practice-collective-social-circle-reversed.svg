@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">Private Practice Collective social circle icon reversed</title>
+  <desc id="desc">A light circular social-profile icon with a plum P and peach accent for Private Practice Collective.</desc>
+  <circle cx="540" cy="540" r="510" fill="#FFFFFF"></circle>
+  <circle cx="540" cy="540" r="498" fill="none" stroke="#E4DED8" stroke-width="24"></circle>
+  <text x="540" y="680" font-family="Playfair Display, Georgia, serif" font-size="500" font-weight="500" text-anchor="middle" fill="#554861">P</text>
+  <path d="M682 310 C795 392 820 548 718 653" fill="none" stroke="#E7B7A6" stroke-width="48" stroke-linecap="round"></path>
+</svg>

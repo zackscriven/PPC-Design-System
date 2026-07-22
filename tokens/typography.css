@@ -1,0 +1,23 @@
+/* Type: Playfair Display (display serif) + Nunito (body). Both locked per Brand Guidelines v0.2. */
+:root{
+--font-display:'Playfair Display',Georgia,serif;
+--font-body:'Nunito',Arial,sans-serif;
+/* Scale — PROPOSED (not brand-received): 1.25 ratio on 16px base */
+--text-xs:12px;
+--text-sm:14px;
+--text-base:16px;
+--text-lg:20px;
+--text-xl:25px;
+--text-2xl:31px;
+--text-3xl:39px;
+--text-4xl:49px;
+--text-5xl:61px;
+--leading-tight:1.15;
+--leading-snug:1.3;
+--leading-body:1.6;
+--tracking-label:0.12em; /* short caps labels only, e.g. PRACTICEOS */
+--weight-body:400;
+--weight-semibold:600;
+--weight-bold:700;
+--weight-display:500; /* Playfair medium — restrained, not black */
+}

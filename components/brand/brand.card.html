@@ -1,0 +1,16 @@
+<!-- @dsCard group="Components" viewport="700x320" name="Logo Lockups" subtitle="Inline-SVG lockups — true webfont rendering" -->
+<!DOCTYPE html><html><head><link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+</head><body style="margin:0;background:#fff;padding:20px">
+<div id="root"></div>
+<script type="text/babel">
+const {Logo}=window.PrivatePracticeCollectiveDesignSystem_9dc6d2;
+ReactDOM.createRoot(document.getElementById('root')).render(<div style={{display:'flex',flexDirection:'column',gap:'14px'}}>
+<div style={{display:'flex',alignItems:'center',gap:'28px'}}><Logo brand="collective" height={52}/><Logo kind="stacked" height={110}/><Logo kind="mark" height={52}/></div>
+<Logo brand="crm" height={52}/>
+<div style={{background:'#3A3044',padding:'16px 20px',borderRadius:'10px',display:'flex',gap:'28px'}}><Logo brand="collective" tone="dark" height={44}/><Logo brand="crm" tone="dark" height={44}/></div>
+</div>);
+</script></body></html>

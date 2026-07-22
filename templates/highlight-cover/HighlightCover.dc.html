@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Highlight Cover" description="1080×1080 Instagram highlight cover — pick a pillar (or evergreen) and the background + serif word switch together; dashed ring shows the circular crop" -->
+<helmet><script src="./ds-base.js"></script><style>html,body{margin:0}</style></helmet>
+<div style="width:1080px;height:1080px;position:relative;overflow:hidden;font-family:var(--font-body)">
+<sc-if value="{{ isCaseStudies }}" hint-placeholder-val="{{ true }}"><div style="position:absolute;inset:0;background:#554861;display:flex;align-items:center;justify-content:center"><span style="font-family:var(--font-display);font-size:300px;font-weight:500;font-style:italic;color:#FFF8F2">Proof</span></div></sc-if>
+<sc-if value="{{ isNews }}" hint-placeholder-val="{{ false }}"><div style="position:absolute;inset:0;background:#3A3044;display:flex;align-items:center;justify-content:center"><span style="font-family:var(--font-display);font-size:300px;font-weight:500;font-style:italic;color:#FFF8F2">News</span></div></sc-if>
+<sc-if value="{{ isEducation }}" hint-placeholder-val="{{ false }}"><div style="position:absolute;inset:0;background:#7C666B;display:flex;align-items:center;justify-content:center"><span style="font-family:var(--font-display);font-size:300px;font-weight:500;font-style:italic;color:#FFF8F2">Grow</span></div></sc-if>
+<sc-if value="{{ isOffer }}" hint-placeholder-val="{{ false }}"><div style="position:absolute;inset:0;background:#B89968;display:flex;align-items:center;justify-content:center"><span style="font-family:var(--font-display);font-size:280px;font-weight:500;font-style:italic;color:#FFF8F2">Offer</span></div></sc-if>
+<sc-if value="{{ isWorkshops }}" hint-placeholder-val="{{ false }}"><div style="position:absolute;inset:0;background:#8B7E96;display:flex;align-items:center;justify-content:center"><span style="font-family:var(--font-display);font-size:260px;font-weight:500;font-style:italic;color:#FFF8F2">Events</span></div></sc-if>
+<sc-if value="{{ isStartHere }}" hint-placeholder-val="{{ false }}"><div style="position:absolute;inset:0;background:#FFFFFF;display:flex;align-items:center;justify-content:center"><div style="position:absolute;inset:70px;border:14px solid #EFCB9D;border-radius:50%"></div><span style="font-family:var(--font-display);font-size:240px;font-weight:500;font-style:italic;color:#554861">Start</span></div></sc-if>
+<sc-if value="{{ isFounding }}" hint-placeholder-val="{{ false }}"><div style="position:absolute;inset:0;background:#FFFFFF;display:flex;align-items:center;justify-content:center"><div style="position:absolute;inset:70px;border:14px solid #B89968;border-radius:50%"></div><span style="font-family:var(--font-display);font-size:190px;font-weight:500;font-style:italic;color:#B89968">Founding</span></div></sc-if>
+<sc-if value="{{ showGuides }}" hint-placeholder-val="{{ true }}"><div style="position:absolute;inset:0;border-radius:50%;border:3px dashed rgba(255,255,255,.45);box-sizing:border-box;pointer-events:none"></div></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1080,&quot;height&quot;:1080},&quot;pillar&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;case-studies&quot;,&quot;options&quot;:[&quot;case-studies&quot;,&quot;news&quot;,&quot;education&quot;,&quot;offer&quot;,&quot;workshops&quot;,&quot;start-here&quot;,&quot;founding-evergreen&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Pillar / evergreen&quot;},&quot;showGuides&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Export (turn crop ring off before exporting)&quot;}}">
+class Component extends DCLogic {
+renderVals() {
+const p=this.props.pillar??'case-studies';
+return {isCaseStudies:p==='case-studies',isNews:p==='news',isEducation:p==='education',isOffer:p==='offer',isWorkshops:p==='workshops',isStartHere:p==='start-here',isFounding:p==='founding-evergreen',showGuides:this.props.showGuides??true};
+}
+}
+</script>
+</body>
+</html>

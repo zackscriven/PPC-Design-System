@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Social Post" description="1080×1350 pillar post master — pick a content pillar and the kicker + accent recolor together" -->
+<helmet><script src="./ds-base.js"></script><style>html,body{margin:0}</style></helmet>
+<div style="width:1080px;height:1350px;background:#FFFFFF;position:relative;overflow:hidden;font-family:var(--font-body)">
+<div style="position:absolute;top:80px;left:80px"><svg viewBox="0 0 124 124" style="width:170px;height:170px;display:block"><rect width="124" height="124" rx="24" fill="#554861"></rect><rect x="12" y="12" width="100" height="100" rx="18" fill="none" stroke="#EFCB9D" stroke-width="2.5"></rect><text x="62" y="87" font-family="var(--font-display)" font-size="78" font-weight="500" text-anchor="middle" fill="#FFF8F2">P</text></svg></div>
+<div style="position:absolute;left:80px;right:80px;top:420px;font-family:var(--font-display);font-weight:500;font-size:88px;line-height:1.14;color:#241B29;text-wrap:pretty">XX new clients. One calmer system.</div>
+<sc-if value="{{ isCaseStudies }}" hint-placeholder-val="{{ true }}">
+<div style="position:absolute;top:120px;right:80px;font-weight:700;font-size:26px;letter-spacing:.14em;text-align:right;color:#554861">CASE STUDIES &amp; PROOF</div>
+<div style="position:absolute;left:80px;bottom:260px;width:120px;height:4px;background:#554861"></div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:150px;display:flex;align-items:center;justify-content:space-between;padding:0 80px;box-sizing:border-box;background:#554861"><div style="font-weight:700;font-size:30px;color:#FFFFFF">@privatepracticecrm</div><div style="font-weight:700;font-size:22px;letter-spacing:.14em;color:#EFCB9D">PRIVATE PRACTICE CRM</div></div>
+</sc-if>
+<sc-if value="{{ isNews }}" hint-placeholder-val="{{ false }}">
+<div style="position:absolute;top:120px;right:80px;font-weight:700;font-size:26px;letter-spacing:.14em;text-align:right;color:#3A3044">COMPANY &amp; PRODUCT NEWS</div>
+<div style="position:absolute;left:80px;bottom:260px;width:120px;height:4px;background:#3A3044"></div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:150px;display:flex;align-items:center;justify-content:space-between;padding:0 80px;box-sizing:border-box;background:#3A3044"><div style="font-weight:700;font-size:30px;color:#FFFFFF">@privatepracticecrm</div><div style="font-weight:700;font-size:22px;letter-spacing:.14em;color:#EFCB9D">PRIVATE PRACTICE CRM</div></div>
+</sc-if>
+<sc-if value="{{ isEducation }}" hint-placeholder-val="{{ false }}">
+<div style="position:absolute;top:120px;right:80px;font-weight:700;font-size:26px;letter-spacing:.14em;text-align:right;color:#7C666B">GROWTH EDUCATION</div>
+<div style="position:absolute;left:80px;bottom:260px;width:120px;height:4px;background:#7C666B"></div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:150px;display:flex;align-items:center;justify-content:space-between;padding:0 80px;box-sizing:border-box;background:#7C666B"><div style="font-weight:700;font-size:30px;color:#FFFFFF">@privatepracticecrm</div><div style="font-weight:700;font-size:22px;letter-spacing:.14em;color:#EFCB9D">PRIVATE PRACTICE CRM</div></div>
+</sc-if>
+<sc-if value="{{ isOffer }}" hint-placeholder-val="{{ false }}">
+<div style="position:absolute;top:120px;right:80px;font-weight:700;font-size:26px;letter-spacing:.14em;text-align:right;color:#B89968">FOUNDING MEMBER</div>
+<div style="position:absolute;left:80px;bottom:260px;width:120px;height:4px;background:#B89968"></div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:150px;display:flex;align-items:center;justify-content:space-between;padding:0 80px;box-sizing:border-box;background:#B89968"><div style="font-weight:700;font-size:30px;color:#FFFFFF">@privatepracticecrm</div><div style="font-weight:700;font-size:22px;letter-spacing:.14em;color:#3A3044">PRIVATE PRACTICE CRM</div></div>
+</sc-if>
+<sc-if value="{{ isWorkshops }}" hint-placeholder-val="{{ false }}">
+<div style="position:absolute;top:120px;right:80px;font-weight:700;font-size:26px;letter-spacing:.14em;text-align:right;color:#8B7E96">WORKSHOPS &amp; EVENTS</div>
+<div style="position:absolute;left:80px;bottom:260px;width:120px;height:4px;background:#8B7E96"></div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:150px;display:flex;align-items:center;justify-content:space-between;padding:0 80px;box-sizing:border-box;background:#8B7E96"><div style="font-weight:700;font-size:30px;color:#FFFFFF">@privatepracticecrm</div><div style="font-weight:700;font-size:22px;letter-spacing:.14em;color:#EFCB9D">PRIVATE PRACTICE CRM</div></div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1080,&quot;height&quot;:1350},&quot;pillar&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;case-studies&quot;,&quot;options&quot;:[&quot;case-studies&quot;,&quot;news&quot;,&quot;education&quot;,&quot;offer&quot;,&quot;workshops&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Content pillar&quot;}}">
+class Component extends DCLogic {
+renderVals() {
+const p=this.props.pillar??'case-studies';
+return {isCaseStudies:p==='case-studies',isNews:p==='news',isEducation:p==='education',isOffer:p==='offer',isWorkshops:p==='workshops'};
+}
+}
+</script>
+</body>
+</html>
